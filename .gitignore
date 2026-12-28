@@ -166,3 +166,25 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+
+# Local Python virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+# Compiled binaries from hello-world practice
+practice/hello-world/hello
+practice/hello-world/hello-rust
